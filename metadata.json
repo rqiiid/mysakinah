@@ -1,0 +1,6 @@
+{
+  "name": "Sakinah",
+  "description": "Serene, offline-first Islamic companion offering the complete Hafs & Warsh Quran Mushaf with gapless recitation, studio-clear Adhan prayer times with phone alerts, 322+ verified Duaas, a tactile Tasbih counter, daily prayer tracking, and an exact Qibla compass in English and Arabic.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,239 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #eff5f1;
+  --bg-surface: #ffffff;
+  --bg-mushaf: #fcfaf2;
+  --bg-muted: #e3eee7;
+  --bg-accent-soft: #dcf0e5;
+  --border-subtle: #cfe0d6;
+  --border-mushaf: #c4ae78;
+  --text-primary: #0f241b;
+  --text-secondary: #375749;
+  --text-muted: #526f62;
+  --accent: #0d5c40;
+  --accent-hover: #094932;
+  --accent-bright: #167a56;
+  --accent-surface: #0c4d35;
+  --brass: #94712e;
+  --brass-soft: #f5eedc;
+}
+
+.dark {
+  --bg-canvas: #081410;
+  --bg-surface: #0f2019;
+  --bg-mushaf: #0e1c16;
+  --bg-muted: #162b22;
+  --bg-accent-soft: #153528;
+  --border-subtle: #203b2f;
+  --border-mushaf: #7a6337;
+  --text-primary: #eef6f1;
+  --text-secondary: #b4cec0;
+  --text-muted: #86a796;
+  --accent: #2db47d;
+  --accent-hover: #3ec78f;
+  --accent-bright: #4cd49b;
+  --accent-surface: #0c3324;
+  --brass: #d4b065;
+  --brass-soft: #261f12;
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang="ar"] {
+  font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  margin: 0;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+html[lang="ar"] .font-display {
+  font-family: "Amiri", "IBM Plex Sans Arabic", serif;
+  letter-spacing: 0;
+}
+
+/* Hafs 'an 'Asim — Classical Madani Naskh */
+.font-quran-hafs {
+  font-family: "Amiri Quran", "Amiri", "Traditional Arabic", serif;
+  line-height: 2.35;
+  word-spacing: 0.08em;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+/* Warsh 'an Nafi' — Full Unicode support for U+06EC, U+08F0-08F2, imalah & naql marks */
+.font-quran-warsh {
+  font-family: "Scheherazade New", "Amiri", "Traditional Arabic", serif;
+  line-height: 2.25;
+  word-spacing: 0.06em;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+.font-quran {
+  font-family: "Amiri Quran", "Amiri", "Traditional Arabic", serif;
+  line-height: 2.3;
+}
+
+.font-arabic {
+  font-family: "Amiri", "Scheherazade New", "Traditional Arabic", serif;
+  line-height: 2.05;
+}
+
+.mushaf-frame {
+  background-color: var(--bg-mushaf);
+  border: 1.5px solid var(--border-mushaf);
+  box-shadow: inset 0 0 0 6px var(--bg-mushaf), inset 0 0 0 7px color-mix(in srgb, var(--border-mushaf) 55%, transparent);
+}
+
+/* Eye-Care Warm Sepia — gentle, glare-free reading */
+.mushaf-theme-sepia {
+  --bg-mushaf: #f4e8ce;
+  --border-mushaf: #bfa470;
+  --text-primary: #261d12;
+  --text-secondary: #53422d;
+  --text-muted: #6e5a40;
+  --accent: #135a3f;
+  --accent-soft-mushaf: rgba(19, 90, 63, 0.16);
+  --brass: #8a6423;
+  --brass-soft: #e6d5af;
+  --bg-accent-soft: #eadcc0;
+}
+
+/* High-Contrast Easy Reading — crisp jet black on soft warm white for low vision */
+.mushaf-theme-comfort {
+  --bg-mushaf: #fffef8;
+  --border-mushaf: #155c42;
+  --text-primary: #060807;
+  --text-secondary: #1e2824;
+  --text-muted: #34443d;
+  --accent: #094f35;
+  --accent-soft-mushaf: rgba(9, 79, 53, 0.2);
+  --brass: #734c0e;
+  --brass-soft: #f0e3bf;
+  --bg-accent-soft: #e2f2ea;
+}
+
+/* Soft Night — deep relaxed charcoal-green without harsh contrast */
+.mushaf-theme-night {
+  --bg-mushaf: #121a16;
+  --border-mushaf: #5b7265;
+  --text-primary: #edf2ee;
+  --text-secondary: #b9c9bf;
+  --text-muted: #8fa397;
+  --accent: #52cc97;
+  --accent-soft-mushaf: rgba(82, 204, 151, 0.22);
+  --brass: #e0be72;
+  --brass-soft: #2a2417;
+  --bg-accent-soft: #1b2d24;
+}
+
+.mushaf-theme-comfort .mushaf-flow {
+  font-weight: 500;
+  letter-spacing: 0;
+  word-spacing: 0.12em;
+  line-height: 2.55;
+}
+
+.mushaf-flow {
+  text-align: justify;
+  text-align-last: center;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes tasbih-ripple {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+}
+
+.animate-tasbih-ripple {
+  animation: tasbih-ripple 480ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes gentle-fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-gentle-in {
+  animation: gentle-fade-in 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes reader-scale-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.985) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-reader-in {
+  animation: reader-scale-in 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 83, 60, 0.18);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+}

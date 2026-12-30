@@ -1,0 +1,35 @@
+[
+  {
+    "id": "update-v2-1",
+    "version": "v2.1",
+    "category": "release",
+    "date": "2026-12-30",
+    "pinned": true,
+    "title": "Emerald Edition: Gapless Quran, Phone Adhan Alerts & Admin Panel",
+    "titleAr": "الإصدار الأخضر: تلاوة متصلة دون توقف، إشعارات الأذان ولوحة الإدارة",
+    "body": "Sakinah now defaults to Algiers, Algeria with automatic device location detection, dual-buffered zero-delay Quran recitation across ayahs, studio-clear Adhan voices with loudness clarity boost and phone notifications, silent updates with zero refresh prompts, a daily prayer checklist, and a built-in Admin Panel to publish updates.",
+    "bodyAr": "أصبح تطبيق سكينة يعتمد الجزائر العاصمة افتراضياً مع التحديد التلقائي لموقع الهاتف، وتشغيل متصل للقرآن الكريم دون توقف بين الآيات، وأصوات أذان استوديو نقية مع تضخيم واضح وإشعارات للهاتف، وتحديثات صامتة دون إعادة تحميل، ومتابعة يومية للصلوات، ولوحة إدارة لنشر التحديثات."
+  },
+  {
+    "id": "update-v2-0",
+    "version": "v2.0",
+    "category": "content",
+    "date": "2026-12-28",
+    "pinned": false,
+    "title": "322 Authentic Offline Duaas & Redesigned Tasbih",
+    "titleAr": "٣٢٢ دعاءً موثّقاً دون إنترنت ومسبحة رقمية متطورة",
+    "body": "Added the complete verified Hisn al-Muslim collection and verbatim Quranic supplications for full offline access, paired with a smooth bead-ring Tasbih counter featuring soft audio and haptic feedback.",
+    "bodyAr": "تمت إضافة حصن المسلم الكامل والأدعية القرآنية الموثّقة للعمل دون إنترنت، مع مسبحة رقمية دائرية سلسة وتأثيرات صوتية واهتزازية هادئة."
+  },
+  {
+    "id": "update-v1-5",
+    "version": "v1.5",
+    "category": "feature",
+    "date": "2026-12-20",
+    "pinned": false,
+    "title": "Complete Offline Hafs & Warsh Mushaf",
+    "titleAr": "المصحف الشريف الكامل بروايتي حفص وورش دون إنترنت",
+    "body": "Read the pure Arabic Mushaf in Hafs 'an 'Asim (including 604 Madinah pages) and Warsh 'an Nafi' completely offline in English or Arabic.",
+    "bodyAr": "اقرأ المصحف العربي الصافي بروايتي حفص عن عاصم (٦٠٤ صفحة) وورش عن نافع بالكامل دون الحاجة للاتصال بالإنترنت."
+  }
+]

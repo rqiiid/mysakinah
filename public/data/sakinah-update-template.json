@@ -1,0 +1,11 @@
+{
+  "version": "v2.3",
+  "category": "release",
+  "date": "2026-12-30",
+  "pinned": true,
+  "title": "New Update Title (English)",
+  "titleAr": "عنوان التحديث الجديد (بالعربية)",
+  "body": "Write what is new in this release of Sakinah here. Upload this file directly from the Admin Panel under Updates.",
+  "bodyAr": "اكتب تفاصيل التحديث الجديد لتطبيق سكينة هنا. يمكنك رفع هذا الملف مباشرة من لوحة الإدارة.",
+  "linkUrl": "https://mysakinah.cv"
+}
