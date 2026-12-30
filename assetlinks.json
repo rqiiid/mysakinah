@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "cv.mysakinah.www.twa",
+        "sha256_cert_fingerprints": ["DC:04:51:E3:33:BF:0B:FA:8C:87:66:51:B8:03:39:E8:2C:75:60:42:9D:7B:B9:A6:78:EC:79:3C:F0:22:12:B1"]
+      }
+    }]
